@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login/Registration</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+<div class="container">
+    <div class="form-box" id="form-box">
+        <div class="button-box">
+            <button onclick="showLogin()">Login</button>
+            <button onclick="showRegister()">Registration</button>
+        </div>
+
+        <form id="login-form" class="form" method="post" action="/login">
+            <h2>Login</h2>
+
+            <input type="text" name="username" placeholder="Username" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <button type="submit">Login</button>
+            <button type="button" class="switch-link" onclick="showRegister()">Don't have an account? Register</button>
+        </form>
+
+        <form id="register-form" class="form" method="post" action="/register">
+            <h2>Registration</h2>
+
+            <input type="text" name="username" placeholder="Username" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <button type="submit">Submit</button>
+            <button type="button" class="switch-link" onclick="showLogin()">Already have an account? Login</button>
+        </form>
+    </div>
+</div>
+
+<script>
+    function showLogin(){
+        document.getElementById("login-form").classList.add("active");
+        document.getElementById("register-form").classList.remove("active");
+    }
+
+    function showRegister(){
+        document.getElementById("register-form").classList.add("active");
+        document.getElementById("login-form").classList.remove("active");
+    }
+
+    window.onload = function() {
+        showLogin();
+
+        const urlParams = new URLSearchParams(window.location.search);
+        const message = urlParams.get('message');
+        const type = urlParams.get('type');
+
+        if (message) {
+            alert(message);
+
+            if (history.replaceState) {
+                const cleanUrl = window.location.origin + window.location.pathname;
+                history.replaceState(null, '', cleanUrl);
+            }
+        }
+    };
+</script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #232526 0%, #414345 100%);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 380px;
+    background: #fff;
+    padding: 32px 28px 28px 28px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+    border-radius: 16px;
+    border: 1px solid #e0e0e0;
+}
+
+.button-box {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.button-box button {
+    flex: 1;
+    padding: 12px 0;
+    margin: 0 4px;
+    cursor: pointer;
+    background: #1976d2;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: background 0.2s;
+}
+
+.button-box button:hover {
+    background: #1565c0;
+}
+
+.form {
+    display: none;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.form.active {
+    display: flex;
+}
+
+.form h2 {
+    margin-bottom: 10px;
+    color: #1976d2;
+    text-align: center;
+    font-weight: 700;
+}
+
+.form input {
+    padding: 10px 12px;
+    font-size: 15px;
+    border: 1px solid #bdbdbd;
+    border-radius: 5px;
+    outline: none;
+    transition: border 0.2s;
+}
+
+.form input:focus {
+    border: 1.5px solid #1976d2;
+}
+
+.form button[type="submit"] {
+    padding: 12px;
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background 0.2s;
+}
+
+.form button[type="submit"]:hover {
+    background: #1565c0;
+}
+
+.switch-link {
+    margin-top: 8px;
+    background: none;
+    border: none;
+    color: #1976d2;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: underline;
+    transition: color 0.2s;
+}
+
+.switch-link:hover {
+    color: #0d47a1;
+}
+
+label {
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+@media (max-width: 500px) {
+    .container {
+        width: 95vw;
+        padding: 18px 8px;
+    }
+}
+/* Personal Info Form Enhancements */
+.personal-info-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    background: #f7fafd;
+    padding: 28px 22px 22px 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px 0 rgba(25, 118, 210, 0.08);
+    border: 1px solid #e3eaf1;
+    margin-top: 18px;
+}
+
+.personal-info-form label {
+    font-size: 16px;
+    color: #1976d2;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.personal-info-form input[type="text"],
+.personal-info-form input[type="date"] {
+    padding: 10px 12px;
+    font-size: 15px;
+    border: 1px solid #bdbdbd;
+    border-radius: 5px;
+    outline: none;
+    background: #fff;
+    transition: border 0.2s;
+}
+
+.personal-info-form input:focus {
+    border: 1.5px solid #1976d2;
+    background: #e3f0fc;
+}
+
+.personal-info-form button[type="submit"] {
+    padding: 12px;
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background 0.2s;
+    letter-spacing: 0.5px;
+}
+
+.personal-info-form button[type="submit"]:hover {
+    background: #1565c0;
+}
+
+.personal-info-header {
+    color: #1976d2;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
